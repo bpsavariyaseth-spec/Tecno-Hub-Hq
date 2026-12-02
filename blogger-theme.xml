@@ -67,6 +67,9 @@
       <a expr:href='data:blog.homepageUrl + "search/label/Gadgets"'>Gadgets</a>
       <a expr:href='data:blog.homepageUrl + "search/label/Apps"'>Apps</a>
       <a expr:href='data:blog.homepageUrl + "search/label/How%20To"'>How To</a>
+      <a expr:href='data:blog.homepageUrl + "p/about-us.html"'>About Us</a>
+      <a expr:href='data:blog.homepageUrl + "p/contact-us.html"'>Contact Us</a>
+      <a expr:href='data:blog.homepageUrl + "p/privacy-policy.html"'>Privacy Policy</a>
     </div>
   </nav>
   <div class='page-wrap'>
