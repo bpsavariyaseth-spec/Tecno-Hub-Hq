@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:version='2' class='v2' expr:dir='data:blog.languageDirection' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <meta content='width=device-width, initial-scale=1' name='viewport'/>
+  <meta content='IE=edge' http-equiv='X-UA-Compatible'/>
+  <b:include data='blog' name='all-head-content'/>
+  <title><data:blog.pageTitle/></title>
+  <b:skin><![CDATA[
+    :root{--ink:#172033;--muted:#667085;--brand:#1769e0;--brand2:#0b3b82;--surface:#fff;--page:#f4f7fb;--line:#e7ebf2;--radius:18px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--page);color:var(--ink);font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:var(--brand);text-decoration:none}a:hover{color:var(--brand2)}
+    .site-header{background:linear-gradient(120deg,#0b2450,#1769e0);color:#fff}
+    .header-inner{max-width:1180px;margin:auto;padding:28px 22px 22px}
+    .brand{display:flex;align-items:center;gap:14px;color:#fff}
+    .brand-mark{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:#fff;color:#1769e0;font-weight:900;font-size:22px;box-shadow:0 8px 24px #001b4933}
+    .brand-title{font-size:clamp(25px,4vw,36px);font-weight:850;letter-spacing:-1px;line-height:1.15}
+    .tagline{margin:7px 0 0 62px;color:#dbeafe;font-size:14px}
+    .nav-wrap{background:#09234b}
+    .nav-inner{max-width:1180px;margin:auto;padding:0 22px;display:flex;gap:24px;align-items:center;min-height:48px;overflow-x:auto}
+    .nav-inner a{color:#eaf2ff;font-size:14px;font-weight:650;white-space:nowrap}
+    .nav-inner a:hover{color:#fff}
+    .page-wrap{max-width:1180px;margin:32px auto;padding:0 22px;display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:28px;align-items:start}
+    .content-card,.sidebar .widget,.blog-posts .post-outer{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 8px 28px #15294a0a}
+    .content-card{padding:26px}
+    .page-heading{font-size:25px;line-height:1.25;margin:0 0 20px;font-weight:800;letter-spacing:-.5px}
+    .blog-posts .post-outer{padding:24px;margin:0 0 22px}
+    h1.post-title,h2.post-title{font-size:clamp(22px,3vw,29px);line-height:1.3;margin:0 0 12px;font-weight:800;letter-spacing:-.5px}
+    .post-title a{color:var(--ink)}.post-title a:hover{color:var(--brand)}
+    .post-header,.post-footer,.post-timestamp,.post-author{color:var(--muted);font-size:13px}
+    .post-body{color:#344054;font-size:16px;line-height:1.85;overflow-wrap:anywhere}
+    .post-body img{max-width:100%;height:auto;border-radius:14px}
+    .post-body h2,.post-body h3{line-height:1.35;color:var(--ink)}
+    .post-body blockquote{margin:20px 0;padding:14px 18px;border-left:4px solid var(--brand);background:#f1f6ff;border-radius:0 12px 12px 0}
+    .sidebar .widget{padding:20px;margin:0 0 20px}
+    .sidebar h2{font-size:17px;margin:0 0 12px;color:var(--ink)}
+    .sidebar ul{padding-left:19px;margin:0}.sidebar li{margin:7px 0}
+    .widget-content{color:#475467;font-size:14px}
+    .blog-pager{display:flex;justify-content:space-between;gap:12px;margin:24px 0}
+    .blog-pager a{display:inline-block;padding:10px 16px;border-radius:10px;background:#e8f1ff;font-weight:700}
+    .site-footer{margin-top:40px;background:#091d3c;color:#cbd5e1}
+    .footer-inner{max-width:1180px;margin:auto;padding:28px 22px;text-align:center;font-size:13px}
+    .footer-inner a{color:#fff}
+    .status-msg-wrap{margin-bottom:20px}
+    .feed-links,.blog-feeds{display:none}
+    .post-labels a{display:inline-block;background:#edf4ff;padding:3px 9px;border-radius:20px;margin:3px;font-size:12px}
+    @media(max-width:850px){.page-wrap{grid-template-columns:1fr;gap:18px;margin:22px auto}.sidebar{display:block}}
+    @media(max-width:560px){.header-inner{padding:22px 16px 18px}.nav-inner{padding:0 16px;gap:18px}.page-wrap{padding:0 14px;margin:16px auto}.content-card{padding:18px}.blog-posts .post-outer{padding:18px}.tagline{margin-left:0}.brand-mark{width:42px;height:42px}.nav-inner a{font-size:13px}}
+  ]]></b:skin>
+</head>
+<body>
+  <header class='site-header'>
+    <div class='header-inner'>
+      <a class='brand' expr:href='data:blog.homepageUrl'>
+        <span class='brand-mark'>T</span>
+        <span class='brand-title'>Tecno Hub HQ</span>
+      </a>
+      <p class='tagline'>Technology • Gadgets • Apps • How-to Guides</p>
+    </div>
+  </header>
+  <nav class='nav-wrap'>
+    <div class='nav-inner'>
+      <a expr:href='data:blog.homepageUrl'>Home</a>
+      <a expr:href='data:blog.homepageUrl + "search/label/Tech%20News"'>Tech News</a>
+      <a expr:href='data:blog.homepageUrl + "search/label/Gadgets"'>Gadgets</a>
+      <a expr:href='data:blog.homepageUrl + "search/label/Apps"'>Apps</a>
+      <a expr:href='data:blog.homepageUrl + "search/label/How%20To"'>How To</a>
+    </div>
+  </nav>
+  <div class='page-wrap'>
+    <main>
+      <div class='content-card'>
+        <b:if cond='data:blog.pageType == "index"'>
+          <h1 class='page-heading'>Latest Technology Updates</h1>
+        </b:if>
+        <b:section id='main' class='main-section' showaddelement='yes' maxwidgets='1'>
+          <b:widget id='Blog1' type='Blog' title='Blog Posts' locked='true'>
+            <b:includable id='main' var='top'>
+              <div class='blog-posts hfeed'>
+                <b:loop values='data:posts' var='post'>
+                  <div class='post-outer'>
+                    <b:include data='post' name='post'/>
+                  </div>
+                </b:loop>
+              </div>
+              <b:include name='nextprev'/>
+            </b:includable>
+          </b:widget>
+        </b:section>
+      </div>
+    </main>
+    <aside class='sidebar'>
+      <b:section id='sidebar' showaddelement='yes' preferred='yes'>
+        <b:widget id='Profile1' type='Profile' title='About Tecno Hub HQ' visible='true'/>
+        <b:widget id='BlogSearch1' type='BlogSearch' title='Search this blog' visible='true'/>
+        <b:widget id='Label1' type='Label' title='Explore Topics' visible='true'/>
+        <b:widget id='PopularPosts1' type='PopularPosts' title='Popular Posts' visible='true'/>
+      </b:section>
+    </aside>
+  </div>
+  <footer class='site-footer'>
+    <div class='footer-inner'>
+      © <data:blog.title/> • All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>
